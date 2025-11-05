@@ -1,0 +1,5 @@
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.txt filter=lfs diff=lfs merge=lfs -text
+dataset/DB-KEGG/disease-sim(target).txt filter=lfs diff=lfs merge=lfs -text
+dataset/DB-KEGG/drug-sim(chemfp).txt filter=lfs diff=lfs merge=lfs -text
+dataset/DB-KEGG/drug-sim(meshcat).txt filter=lfs diff=lfs merge=lfs -text
